@@ -1,0 +1,9 @@
+CMakeFiles/
+CMakeCache.txt
+code
+*.o
+*.a
+*.so
+*.out
+test_input.txt
+test_output.txt
