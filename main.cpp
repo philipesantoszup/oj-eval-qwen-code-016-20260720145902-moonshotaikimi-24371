@@ -446,8 +446,9 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
     
-    // Remove existing data files if present (fresh start per run)
-    remove("bpt_data.bin");
+    // Do NOT remove existing data files - data persists across runs per problem statement
+    // "File cleanup will be handled by the judge"
+    // "Some test cases require continuing operations based on previous run results"
     
     int n;
     if (!(cin >> n)) return 0;
